@@ -1,9 +1,8 @@
 * Assumption:
   * You are running Linux
-  * You are working from this PR https://github.com/XombieOnline/xombie/pull/3
+  * You are working from my dev branch, which just includes a few patches to get things going: https://github.com/mborgerson/xombie/tree/dev
   * You are familiar with using xemu
 * Create bridge (see README)
-* Uncomment pgadmin service in docker-compose.yml
 * Launch the services, eg `docker compose up --build`
 * Navigate in your browser to pgAdmin 4 web interface (http://192.168.5.1:9080, admin@xombie.org, xombie)
 
@@ -13,23 +12,23 @@ Default installation already has a machine account to test with. Here's how you 
 
 Use [XboxEepromEditor](https://github.com/Ernegien/XboxEepromEditor) to create a new (or load your existing) EEPROM for use with xemu.
 
-We will create a new account for machine with serial number `605656256488` and XUID `0xaaaaaaaaaaaaaaaa`. Get your serial number from the EEPROM editor.
+We will create a new account for machine with serial number `605656256488` and xuid `0xaaaaaaaaaaaaaaaa`. Get your serial number from the EEPROM editor.
 
-Add machine account and XUID to `clients` table:
+Add machine account and xuid to `clients` table. Update number in gamertag accoundingly, with `SN.` prefix:
 
 ```
 "xuid","gamertag"
 "aaaaaaaaaaaaaaaa","SN.605656256488"
 ```
 
-Add machine serial number and mac address to `machines` table:
+Add machine serial number and MAC address to `machines` table, get these numbers from your EEPROM:
 
 ```
 "xuid","serial","macaddress"
 "aaaaaaaaaaaaaaaa","605656256488","00:50:f2:c6:f4:8a"
 ```
 
-Finally add keys for the machine. You'll have 5 keys to add, online_key/hdd_key must match what's in the EEPROM.
+Finally add keys for the machine. You'll have 5 keys to add, `online_key` and `hdd_key` must match what's in your EEPROM.
 
 ```
 "xuid","kvno","key","key_type"
@@ -46,7 +45,7 @@ Now booting xemu with NAT enabled, and the EEPROM you created, and a properly co
 
 Provisioning Gamertags
 ----------------------
-We will create a new gamertag `dark_master`, with XUID `0xbbbbbbbbbbbbbbbb`.
+We will create a new gamertag `dark_master`, with xuid `0xbbbbbbbbbbbbbbbb`.
 
 Add gamertag and xuid to `clients` table:
 
@@ -100,6 +99,3 @@ MOTD text requires MOTD PR for now.
 Bonus points
 ------------
 Automate all of this and make it a service
-
-
-
