@@ -174,3 +174,8 @@ xemu -config_path xemu_0.toml -net nic,model=nvnet -net tap,ifname=tap0,script=n
 # Instance 1
 xemu -config_path xemu_1.toml -net nic,model=nvnet -net tap,ifname=tap1,script=no &
 ```
+
+You should be able to host a game on one instance and join from the other via quick match. It is a little buggy.
+
+![Screenshot from 2022-08-24 01-01-29](https://user-images.githubusercontent.com/8210/186848012-4752d809-4019-48c2-9bb5-3af929cc6303.png)
+
