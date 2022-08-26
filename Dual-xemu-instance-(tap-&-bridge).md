@@ -163,6 +163,12 @@ option	lease	864000		# 10 days of seconds
 
 `sudo udhcpd -f ./udhcpd.conf`
 
+Bring up the services if you have not yet
+
+```
+docker compose up --build
+```
+
 Disable networking in each xemu config if it is enabled. We will manually create the network via command line.
 
 Now start each instance like:
