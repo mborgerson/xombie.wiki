@@ -1,5 +1,3 @@
-Dual xemu instance (tap & bridge)
----------------------------------
 To test matchmaking, you can use two xemu instances. I prefer to just use tap devices for this.
 
 You must have both a unique HDD and a unique EEPROM for each instance.
