@@ -94,8 +94,6 @@ Finally, boot xemu and attach `dark_master.img` again. The XBL profile will appe
 
 <img src=https://user-images.githubusercontent.com/8210/186838108-f8b22cd2-92d5-42be-b111-23f205e22ee9.png width=640 />
 
-MOTD text requires MOTD PR for now.
-
 Bonus points
 ------------
 Automate all of this and make it a service
