@@ -39,7 +39,7 @@ Finally add keys for the machine. You'll have 5 keys to add, `online_key` and `h
 "aaaaaaaaaaaaaaaa",1,"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","client_master_key"
 ```
 
-Now booting xemu with NAT enabled, and the EEPROM you created, and a properly configured DNS server should allow passing the connection test, if you have merged my branch at https://github.com/mborgerson/xombie/tree/hacks.
+Now booting xemu with NAT enabled, and the EEPROM you created, and a properly configured DNS server should allow passing the connection test.
 
 <img src=https://user-images.githubusercontent.com/8210/186838187-6d51e98a-2a30-4e23-bffb-e50ec6681bee.png width=400 />
 
